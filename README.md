@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Luiz Miguel! </h1>
+  <h1>Hi, I'm Luiz Miguel Rodrigues da Silva Alves!</h1>
   <h3>Software Engineering Student | Cybersecurity Intern</h3>
   <p>Building my career in Cybersecurity, with a focus on Blue Team, SOC operations and defensive security.</p>
 
@@ -44,6 +44,12 @@ Outside of technology, I enjoy video games — especially **League of Legends** 
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </div>
+
+### 📚 Currently Exploring
+
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+
+<sub>Planned for the NetScanner network security project.</sub>
 
 ---
 
