@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Brazilian **Software Engineering student at UniSenai PR** and currently work as a **Cybersecurity Intern at Tata Consultancy Services (TCS)**. I also have professional experience at **Vectra**.
+I'm a Brazilian **Software Engineering student at UniSenai PR** and currently work as a **Cybersecurity Intern at Tata Consultancy Services (TCS)**.
 
 I'm building my professional path in **Cybersecurity and Information Security**, with a strong interest in **Blue Team and defensive security**. I'm particularly interested in how security teams monitor environments, identify suspicious activity and help protect systems, networks and data.
 
@@ -26,7 +26,7 @@ The areas I'm most interested in exploring include:
 - 🌐 **Network Security:** understanding network traffic, protocols and infrastructure protection.
 - 📊 **SIEM & Log Analysis:** exploring how security events and logs support detection and investigation.
 
-I also have a background in software development, working with **Java, Python and JavaScript**, and have explored both front-end and back-end development. During my degree, I've taken part in academic projects involving organizations such as **Volkswagen, CPV, Homeney, COPEL and ADEMICON**.
+I also have a background in software development, working with **Java, Python and JavaScript**, and have explored both front-end and back-end development. During my degree, I've taken part in academic projects involving organizations such as **Volkswagen, CPV, Homeney, Vectra, COPEL and ADEMICON**.
 
 I'm continuously learning, strengthening my technical foundations and looking for opportunities to apply what I study through academic work and personal projects. My goal is to grow into a cybersecurity professional and contribute to **Blue Team / SOC environments**, helping detect threats and improve digital security.
 
