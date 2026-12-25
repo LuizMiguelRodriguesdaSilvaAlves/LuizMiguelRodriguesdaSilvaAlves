@@ -76,7 +76,7 @@ Gaming is one of my favorite hobbies. Here are some of the games I play and the 
   <img src="https://img.shields.io/badge/Honkai%3A_Star_Rail-LupoHyper-7B68EE?style=for-the-badge" alt="Honkai: Star Rail — LupoHyper" />
   <img src="https://img.shields.io/badge/HSR_UID-603163342-555555?style=for-the-badge" alt="Honkai: Star Rail UID 603163342" />
   <br>
-  <img src="https://images.rpgsite.net/articles/thumbnail/da49c9a1/17424/original/silver-palace-thumb-2.png" height="120" alt="Silver Palace official game logo artwork" title="Silver Palace" />
+  <img src="https://images.rpgsite.net/articles/thumbnail/da49c9a1/17424/original/silver-palace-thumb-2.png" height="28" alt="Silver Palace official game logo artwork" title="Silver Palace" />
   <br>
   <img src="https://img.shields.io/badge/Silver_Palace-LupoHyper-C0A56A?style=for-the-badge" alt="Silver Palace — LupoHyper" />
   <img src="https://img.shields.io/badge/Silver_Palace_UID-4601068996-555555?style=for-the-badge" alt="Silver Palace UID 4601068996" />
