@@ -76,6 +76,11 @@ Gaming is one of my favorite hobbies. Here are some of the games I play and the 
   <img src="https://img.shields.io/badge/Honkai%3A_Star_Rail-LupoHyper-7B68EE?style=for-the-badge" alt="Honkai: Star Rail — LupoHyper" />
   <img src="https://img.shields.io/badge/HSR_UID-603163342-555555?style=for-the-badge" alt="Honkai: Star Rail UID 603163342" />
   <br>
+  <img src="https://images.rpgsite.net/articles/thumbnail/da49c9a1/17424/original/silver-palace-thumb-2.png" height="120" alt="Silver Palace official game logo artwork" title="Silver Palace" />
+  <br>
+  <img src="https://img.shields.io/badge/Silver_Palace-LupoHyper-C0A56A?style=for-the-badge" alt="Silver Palace — LupoHyper" />
+  <img src="https://img.shields.io/badge/Silver_Palace_UID-4601068996-555555?style=for-the-badge" alt="Silver Palace UID 4601068996" />
+  <br>
   <img src="https://play-lh.googleusercontent.com/N8j-t_IXvDvqFzN3U_19OJPIyAHHgljwVa7TMyCYpdRXRykalU3HKq9u9oPnzDXEkUOX1yyuX16yuWNDrUC_Uw=w72-h72" height="28" alt="Zenless Zone Zero app icon" />
   <img src="https://img.shields.io/badge/Zenless_Zone_Zero-LupoHyper-EA7A32?style=for-the-badge" alt="Zenless Zone Zero — LupoHyper" />
   <img src="https://img.shields.io/badge/ZZZ_UID-1001648874-555555?style=for-the-badge" alt="Zenless Zone Zero UID 1001648874" />
